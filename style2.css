@@ -1,3 +1,24 @@
 .fondo{
+    background-color: rgb(12, 224, 143);
+    padding: 50px;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    place-content: start;
+    align-items: start;
+}
+
+.item1{
+    background-color: rgb(0, 255, 34);
+    padding: 5px;
+
+}
+
+.main{
+    background-color: rgb(0, 255, 136);
+    padding: 5px;
     
 }
